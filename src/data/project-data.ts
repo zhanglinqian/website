@@ -1,6 +1,35 @@
 import type {Project} from "./types.ts";
 
 /**
+ * Project categories data
+ * */
+export const categories = [
+    { id: 'all', name: 'All Projects', icon: 'Grid3X3' },
+    { id: 'web-dev', name: 'Web Dev', icon: 'Globe' },
+    { id: 'data-science', name: 'Data Science', icon: 'BarChart3' },
+    { id: 'devops', name: 'DevOps', icon: 'Cloud' },
+    { id: 'mobile', name: 'Mobile', icon: 'Smartphone' },
+    { id: 'ai-ml', name: 'AI/ML', icon: 'Brain' }
+];
+
+/**
+ * Project difficulties data
+ * */
+export const difficulties = [
+    { id: 'all', name: 'All Levels' },
+    { id: 'beginner', name: 'Beginner Friendly' },
+    { id: 'intermediate', name: 'Intermediate' },
+    { id: 'advanced', name: 'Advanced' }
+];
+
+/**
+ * Project languages data
+ * */
+export const languages = [
+    'TypeScript', 'Python', 'Rust', 'Go', 'C++', 'JavaScript', 'Java'
+];
+
+/**
  * Point of entry to add projects
  * */
 export const projects: Project[] = [
