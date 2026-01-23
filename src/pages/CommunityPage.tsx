@@ -6,7 +6,6 @@ import { ContributorCard } from '@/components/ContributorCard';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Input } from '@/components/ui/input';
 import { boardMembers } from '@/data/board-data';
 import { contributors, contributorStats } from '@/data/contributor-data';
 import { motion } from 'framer-motion';
@@ -26,8 +25,7 @@ import {
     Handshake,
     ArrowRight,
     CheckCircle,
-    AlertTriangle,
-    ExternalLink
+    AlertTriangle
 } from 'lucide-react';
 
 export function CommunityPage() {
@@ -68,7 +66,7 @@ export function CommunityPage() {
     ];
 
     const socialLinks = [
-        { icon: Github, name: 'GitHub', handle: '@bosf', url: 'https://github.com/bergencc' },
+        { icon: Github, name: 'GitHub', handle: '@bergencc', url: 'https://github.com/bergencc' },
         { icon: MessageCircle, name: 'Discord', handle: 'BergenCC OpenSource Foundation', url: 'https://discord.gg/bergencc' },
     ];
 
@@ -115,9 +113,9 @@ export function CommunityPage() {
                             >
                                 {[
                                     { label: 'Board Members', value: boardMembers.length.toString().padStart(2, '0') },
-                                    { label: 'Active Mentors', value: contributorStats.mentors + 8 },
-                                    { label: 'Graduated Projects', value: '12' },
-                                    { label: 'Active Mentees', value: '56', highlight: true }
+                                    { label: 'Active Mentors', value: 1 },
+                                    { label: 'Graduated Projects', value: '5' },
+                                    { label: 'Active Mentees', value: '5', highlight: true }
                                 ].map((stat) => (
                                     <div
                                         key={stat.label}
@@ -154,12 +152,6 @@ export function CommunityPage() {
                                     The elected leaders guiding our foundation's direction
                                 </p>
                             </div>
-                            <Button variant="outline" asChild>
-                                <a href="#" className="hidden md:flex items-center gap-2">
-                                    View Bylaws
-                                    <ExternalLink className="w-4 h-4" />
-                                </a>
-                            </Button>
                         </div>
 
                         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -240,63 +232,6 @@ export function CommunityPage() {
                     </div>
                 </section>
 
-                {/* Incubate Your Project Section */}
-                <section className="py-16 bg-card/30 border-t border-border" id="incubation">
-                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                        <div className="max-w-2xl mx-auto">
-                            <Card className="border-primary/20">
-                                <CardHeader>
-                                    <CardTitle className="text-2xl">Incubate Your Project</CardTitle>
-                                    <p className="text-muted-foreground">
-                                        Got a campus-centric software idea? Let's scale it together.
-                                        Our foundation provides CI/CD, hosting, and peer review.
-                                    </p>
-                                </CardHeader>
-                                <CardContent className="space-y-6">
-                                    <div className="grid md:grid-cols-2 gap-4">
-                                        <div className="space-y-2">
-                                            <label className="text-sm text-muted-foreground uppercase tracking-wider">
-                                                Project Name
-                                            </label>
-                                            <Input placeholder="e.g. Campus Maps Redux" className="bg-background" />
-                                        </div>
-                                        <div className="space-y-2">
-                                            <label className="text-sm text-muted-foreground uppercase tracking-wider">
-                                                Primary Stack
-                                            </label>
-                                            <select className="w-full h-10 px-3 rounded-md bg-background border border-border text-foreground">
-                                                <option>React / TypeScript</option>
-                                                <option>Python / FastAPI</option>
-                                                <option>Go / Echo</option>
-                                                <option>Rust / Actix</option>
-                                                <option>Other</option>
-                                            </select>
-                                        </div>
-                                    </div>
-                                    <div className="space-y-2">
-                                        <label className="text-sm text-muted-foreground uppercase tracking-wider">
-                                            Vision & Impact
-                                        </label>
-                                        <textarea
-                                            className="w-full h-32 px-3 py-2 rounded-md bg-background border border-border text-foreground resize-none"
-                                            placeholder="How does this help students or the community?"
-                                        />
-                                    </div>
-                                    <div className="flex items-center gap-2">
-                                        <input type="checkbox" id="license" className="w-4 h-4 accent-primary" />
-                                        <label htmlFor="license" className="text-sm text-muted-foreground">
-                                            I agree to open-source this project under the MIT or Apache 2.0 license and follow the Foundation's code of conduct.
-                                        </label>
-                                    </div>
-                                    <Button className="w-full" size="lg">
-                                        Submit Proposal
-                                    </Button>
-                                </CardContent>
-                            </Card>
-                        </div>
-                    </div>
-                </section>
-
                 {/* About / Mission Section */}
                 <section className="py-16 border-t border-border" id="about">
                     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -339,7 +274,7 @@ export function CommunityPage() {
 
                             {/* Right: Plans & Roadmap */}
                             <div>
-                                <Badge className="mb-4 bg-secondary/10 text-secondary border-secondary/30">
+                                <Badge className="mb-4 bg-secondary/10 text-foreground border-secondary/30">
                                     <FileText className="w-3 h-3 mr-1" />
                                     {new Date().getFullYear()} Roadmap
                                 </Badge>
@@ -418,12 +353,6 @@ export function CommunityPage() {
                                             may be reported by contacting the Student Board, Public Safety,
                                             or Student Government Association.
                                         </p>
-                                        <Button variant="outline" asChild>
-                                            <a href="#" className="flex items-center gap-2">
-                                                <FileText className="w-4 h-4" />
-                                                Read Full Document
-                                            </a>
-                                        </Button>
                                     </CardContent>
                                 </Card>
 

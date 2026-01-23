@@ -10,8 +10,6 @@ import { motion } from 'framer-motion';
 import {
     Search,
     Calendar,
-    Sparkles,
-    Send,
     ChevronRight,
     Rocket,
     Users
@@ -160,36 +158,6 @@ export function EventsPage() {
                                 </p>
                             </div>
                         )}
-                    </div>
-                </section>
-
-                {/* Host Event CTA */}
-                <section className="py-16 border-t border-border">
-                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                        <div className="relative overflow-hidden rounded-2xl bg-linear-to-br from-card via-card to-primary/5 border border-border p-8 md:p-12">
-                            {/* Background decorations */}
-                            <div className="absolute top-0 right-0 w-64 h-64 bg-primary/10 rounded-full blur-3xl" />
-                            <div className="absolute bottom-0 left-0 w-64 h-64 bg-secondary/10 rounded-full blur-3xl" />
-
-                            <div className="relative grid md:grid-cols-2 gap-8 items-center">
-                                <div>
-                                    <Badge className="mb-4 bg-secondary/10 text-secondary border-secondary/30">
-                                        <Sparkles className="w-3 h-3 mr-1" />
-                                        Host an Event
-                                    </Badge>
-                                    <h2 className="text-3xl font-display font-bold mb-4">
-                                        Have an Event Idea?
-                                    </h2>
-                                    <p className="text-muted-foreground mb-6">
-                                        Want to host a workshop, organize a hackathon, or lead a tech talk?
-                                    </p>
-                                    <Button size="lg" className="group">
-                                        Submit Proposal
-                                        <Send className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
-                                    </Button>
-                                </div>
-                            </div>
-                        </div>
                     </div>
                 </section>
 

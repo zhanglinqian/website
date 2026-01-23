@@ -105,7 +105,7 @@ export function ProjectDetailPage() {
                             <div>
                                 <div className="flex items-center gap-3 mb-2">
                                     <h1 className="font-display text-3xl md:text-4xl font-bold">{project.name}</h1>
-                                    <Badge variant="secondary" className="font-mono">v2.4.0</Badge>
+                                    <Badge variant="secondary" className="font-mono">public</Badge>
                                 </div>
                                 <p className="text-lg text-muted-foreground max-w-2xl">
                                     {project.description}

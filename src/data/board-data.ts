@@ -10,10 +10,10 @@ export const boardMembers: BoardMember[] = [
         role: "Founder",
         nickname: "ghost",
         department: "Information Technology",
-        year: "2025-",
+        year: "Present",
         bio: "Advocating for a better world, while preparing to leave it.",
         githubUsername: "snabxo",
-        specialties: ["System Design", "Fullstack"],
+        specialties: ["System Design"],
         joinedDate: "2025-11-16"
     },
 ]

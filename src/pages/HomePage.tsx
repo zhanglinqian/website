@@ -25,7 +25,7 @@ const stats = [
     { label: 'Projects', value: '10+', description: 'Open source repos', icon: Code2 },
     { label: 'Contributors', value: '20+', description: 'Active students', icon: Users },
     { label: 'Commits', value: '1k+', description: 'Last 30 days', icon: GitCommit },
-    { label: 'Research', value: '5+', description: 'Campus locations', icon: TestTubeDiagonal },
+    { label: 'Research', value: '5+', description: 'Initiatives', icon: TestTubeDiagonal },
 ];
 
 const features = [

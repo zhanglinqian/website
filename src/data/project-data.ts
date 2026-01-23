@@ -49,8 +49,8 @@ export const projects: Project[] = [
         license: "",
         repoUrl: "https://github.com/bergencc/website",
         docsUrl: "https://github.com/bergencc/website",
-        maintainers: ["Samuel Brown"],
-        contributors: ["Samuel Brown"],
+        maintainers: ["ghost"],
+        contributors: ["ghost"],
         lastUpdated: "",
         features: [],
         gettingStarted: []
