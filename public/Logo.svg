@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 216.32 215.23">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-2 {
+        fill: url(#linear-gradient);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="42.67" y1="-5.82" x2="173.65" y2="221.05" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fb5600"/>
+      <stop offset=".74" stop-color="#5c1633" stop-opacity=".99"/>
+      <stop offset="1" stop-color="#240046" stop-opacity=".98"/>
+    </linearGradient>
+  </defs>
+  <rect class="cls-2" width="216.32" height="215.23" rx="44.53" ry="44.53"/>
+  <path class="cls-1" d="M64.69,69.47h0c-2.2,2.2-2.2,5.76,0,7.96l21.75,21.75c2.2,2.2,2.2,5.76,0,7.96l-22.24,22.24c-2.2,2.2-2.2,5.76,0,7.96l.36.36c2.2,2.2,5.76,2.2,7.96,0l30.37-30.37c2.21-2.21,2.2-5.78-.02-7.98-7.36-7.28-22.92-22.66-30.25-29.91-2.2-2.18-5.74-2.16-7.93.02Z"/>
+  <path class="cls-1" d="M107.17,137.77h41.44c3.3,0,5.97,2.67,5.97,5.97v.19c0,3.3-2.67,5.97-5.97,5.97h-41.44c-3.31,0-5.99-2.69-5.97-6,0-.06,0-.12,0-.18.02-3.29,2.68-5.94,5.97-5.94Z"/>
+</svg>
