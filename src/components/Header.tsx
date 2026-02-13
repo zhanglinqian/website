@@ -60,7 +60,7 @@ export function Header() {
             </Button>
             <Button size="sm">
               <a
-                href="https://discord.com/bergencc"
+                href="https://discord.gg/wjXqGtsP"
                 target="_blank"
                 rel="noopener noreferrer"
               >
