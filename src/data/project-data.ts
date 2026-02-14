@@ -71,7 +71,7 @@ export const projects: Project[] = [
       "OCAP is a student-led, open framework for creating campus-based zombie apocalypse games that any college can adapt. The goal is to make it simple for students to collaborate across roles (writers, artists, audio, developers, organizers) and quickly draft a playable, campus-specific edition.",
     category: "web-dev",
     difficulty: "beginner",
-    languages: ["TypeScript", "JavaScript", "HTML", "CSS"],
+    languages: ["Markdown"],
     stars: 0,
     forks: 0,
     openIssues: 0,
