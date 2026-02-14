@@ -41,7 +41,7 @@ export function Footer() {
               </span>
             </Link>
             <p className="text-sm text-muted-foreground mb-6 max-w-xs">
-              BergenCC OpenSource Foundation. Empowering student innovation
+              Bergen Open Source Foundation. Empowering student innovation
               through collaborative, open projects.
             </p>
             <div className="flex items-center gap-4">
@@ -115,7 +115,7 @@ export function Footer() {
         {/* Bottom */}
         <div className="mt-12 pt-8 border-t border-border/50 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-sm text-muted-foreground">
-            © {new Date().getFullYear()} BergenCC OpenSource Foundation. Built
+            © {new Date().getFullYear()} Bergen Open Source Foundation. Built
             by students, for the world.
           </p>
           <div className="flex items-center gap-6">
